@@ -1,0 +1,28 @@
+[
+  {
+    "id": "MPEL-EX-001",
+    "title": "Graduate researcher | Atomistic materials physics",
+    "category": "Graduate students",
+    "status": "example",
+    "summary": "Investigate how interstitial chemistry and crystalline defects influence deformation in structural alloys.",
+    "description": "This example illustrates a graduate research topic in atomistic simulation. Potential work includes constructing controlled defect configurations, characterizing segregation and defect transport, and connecting atomistic mechanisms to material response.",
+    "focus": ["Defect physics and interstitial chemistry", "Molecular dynamics and statistical thermodynamics", "Reproducible simulation workflows"],
+    "qualifications": ["Interest in materials science, physics, or engineering", "Willingness to develop computational and scientific programming skills"],
+    "funding": "Not specified; illustrative posting only",
+    "deadline": "",
+    "officialUrl": ""
+  },
+  {
+    "id": "MPEL-EX-002",
+    "title": "Postdoctoral researcher | High-temperature alloys",
+    "category": "Postdoctoral researchers",
+    "status": "example",
+    "summary": "Explore defect-mediated mechanical behavior and microstructural stability in alloys for demanding thermal environments.",
+    "description": "This example illustrates a possible postdoctoral research direction combining atomistic calculations and mechanistic interpretation of alloy behavior.",
+    "focus": ["High-temperature deformation mechanisms", "Phase stability and interface chemistry", "Computational model development and validation"],
+    "qualifications": ["Doctoral training in materials science, physics, or a related discipline", "Experience with computational or experimental materials research"],
+    "funding": "Not specified; illustrative posting only",
+    "deadline": "",
+    "officialUrl": ""
+  }
+]
